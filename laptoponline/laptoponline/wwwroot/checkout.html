@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thanh toán</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        input {
+            display: block;
+            margin: 10px 0;
+            padding: 8px;
+            width: 300px;
+        }
+
+        button {
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Thanh toán</h2>
+
+    <input id="name" placeholder="Tên khách hàng">
+    <input id="phone" placeholder="SĐT">
+    <input id="address" placeholder="Địa chỉ">
+
+    <button onclick="checkout()">Đặt hàng</button>
+
+    <script>function checkout() {
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    if (cart.length === 0) {
+        alert("Giỏ hàng trống");
+        return;
+    }
+
+    const order = {
+        tenKH: document.getElementById("name").value,
+        sdt: document.getElementById("phone").value,
+        diaChi: document.getElementById("address").value,
+        items: cart
+    };
+
+    fetch("/api/donhang", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(order)
+    })
+    .then(res => res.json())
+    .then(data => {
+        alert("Đặt hàng thành công!");
+        localStorage.removeItem("cart");
+        window.location.href = "index.html";
+    });
+
+}</script>
+
+</body>
+</html>

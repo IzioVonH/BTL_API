@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Giỏ hàng</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f5f5f5;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .item {
+            display: flex;
+            background: white;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            justify-content: space-between;
+        }
+
+        button {
+            padding: 5px 10px;
+        }
+
+        .total {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Giỏ hàng</h2>
+
+        <div id="cartList"></div>
+
+        <div class="total" id="total"></div>
+
+        <button onclick="goCheckout()">Thanh toán</button>
+    </div>
+
+    <script>let cart = JSON.parse(localStorage.getItem("cart")) || [];
+const container = document.getElementById("cartList");
+
+function renderCart() {
+    container.innerHTML = "";
+    let total = 0;
+
+    cart.forEach((item, index) => {
+        total += item.price * item.quantity;
+
+        container.innerHTML += `
+            <div class="item">
+                <div>
+                    <b>${item.name}</b><br>
+                    ${item.price.toLocaleString()} VNĐ
+                </div>
+
+                <div>
+                    <button onclick="changeQty(${index}, -1)">-</button>
+                    ${item.quantity}
+                    <button onclick="changeQty(${index}, 1)">+</button>
+                    <button onclick="removeItem(${index})">X</button>
+                </div>
+            </div>
+        `;
+    });
+
+    document.getElementById("total").innerText =
+        "Tổng: " + total.toLocaleString() + " VNĐ";
+}
+
+function changeQty(i, delta) {
+    cart[i].quantity += delta;
+    if (cart[i].quantity <= 0) cart.splice(i,1);
+
+    save();
+}
+
+function removeItem(i) {
+    cart.splice(i,1);
+    save();
+}
+
+function save() {
+    localStorage.setItem("cart", JSON.stringify(cart));
+    renderCart();
+}
+
+function goCheckout() {
+    window.location.href = "checkout.html";
+}
+
+renderCart();</script>
+
+</body>
+</html>

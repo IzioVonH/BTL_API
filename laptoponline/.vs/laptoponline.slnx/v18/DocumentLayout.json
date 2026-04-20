@@ -1,0 +1,529 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\sanpham.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\wwwroot\\sanpham.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\sanphamanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\sanphamanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\laptoponline.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\laptoponline.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\thanhtoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\thanhtoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\taikhoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\taikhoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\chitietgiohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\chitietgiohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\controllers\\chitietdonhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\controllers\\chitietdonhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\dto\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\dto\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|d:\\study\\dai hoc\\nam3\\api\\btl\\laptoponline\\laptoponline\\laptoponline\\models\\chitietgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98A00EC5-35EC-A03C-DAD4-163362EFE12F}|laptoponline\\laptoponline.csproj|solutionrelative:laptoponline\\models\\chitietgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "sanpham.html",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\sanpham.html",
+              "RelativeDocumentMoniker": "laptoponline\\wwwroot\\sanpham.html",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\sanpham.html",
+              "RelativeToolTip": "laptoponline\\wwwroot\\sanpham.html",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAALMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-19T17:30:38.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SanPhamAnh.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\SanPhamAnh.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\SanPhamAnh.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\SanPhamAnh.cs",
+              "RelativeToolTip": "laptoponline\\Models\\SanPhamAnh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T17:21:05.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.js",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\js\\main.js",
+              "RelativeDocumentMoniker": "laptoponline\\wwwroot\\js\\main.js",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\js\\main.js",
+              "RelativeToolTip": "laptoponline\\wwwroot\\js\\main.js",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-19T17:01:44.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "laptoponline\\wwwroot\\css\\style.css",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "laptoponline\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-19T17:00:53.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "laptoponline\\wwwroot\\index.html",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\wwwroot\\index.html",
+              "RelativeToolTip": "laptoponline\\wwwroot\\index.html",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-19T16:59:29.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Program.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Program.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Program.cs",
+              "RelativeToolTip": "laptoponline\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T08:51:39.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\SanPhamController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:09:26.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\SanPham.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\SanPham.cs",
+              "RelativeToolTip": "laptoponline\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T08:56:28.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "laptoponline\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwCwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T08:58:44.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ThanhToan.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\ThanhToan.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\ThanhToan.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\ThanhToan.cs",
+              "RelativeToolTip": "laptoponline\\Models\\ThanhToan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:15:04.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "laptoponline\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Properties\\launchSettings.json",
+              "RelativeToolTip": "laptoponline\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAADgvw4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T09:14:45.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaiKhoanController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\TaiKhoanController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\TaiKhoanController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\TaiKhoanController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\TaiKhoanController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAuwEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:04:37.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\appsettings.json",
+              "RelativeDocumentMoniker": "laptoponline\\appsettings.json",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\appsettings.json",
+              "RelativeToolTip": "laptoponline\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T08:50:00.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GioHangController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\GioHangController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\GioHangController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\GioHangController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\GioHangController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:59:59.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ThanhToanController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\ThanhToanController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\ThanhToanController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\ThanhToanController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\ThanhToanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:15:52.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "laptoponline.csproj",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\laptoponline.csproj",
+              "RelativeDocumentMoniker": "laptoponline\\laptoponline.csproj",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\laptoponline.csproj",
+              "RelativeToolTip": "laptoponline\\laptoponline.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-19T10:56:48.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\NhanVienController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\NhanVienController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\NhanVienController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:19:36.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\KhachHangController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:05:52.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HoaDonController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\HoaDonController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\HoaDonController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\HoaDonController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\HoaDonController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:17:22.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DonHangController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\DonHangController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\DonHangController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\DonHangController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\DonHangController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvzkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:14:06.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChiTietGioHangController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\ChiTietGioHangController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\ChiTietGioHangController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\ChiTietGioHangController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\ChiTietGioHangController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:01:04.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChiTietDonHangController.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\ChiTietDonHangController.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Controllers\\ChiTietDonHangController.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Controllers\\ChiTietDonHangController.cs",
+              "RelativeToolTip": "laptoponline\\Controllers\\ChiTietDonHangController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAUwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:14:30.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\DTO\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "laptoponline\\DTO\\LoginRequest.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\DTO\\LoginRequest.cs",
+              "RelativeToolTip": "laptoponline\\DTO\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:39:37.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TaiKhoan.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\TaiKhoan.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\TaiKhoan.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\TaiKhoan.cs",
+              "RelativeToolTip": "laptoponline\\Models\\TaiKhoan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T09:37:11.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\NhanVien.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\NhanVien.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\NhanVien.cs",
+              "RelativeToolTip": "laptoponline\\Models\\NhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:19:10.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\KhachHang.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\KhachHang.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\KhachHang.cs",
+              "RelativeToolTip": "laptoponline\\Models\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:05:20.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\HoaDon.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\HoaDon.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\HoaDon.cs",
+              "RelativeToolTip": "laptoponline\\Models\\HoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:15:25.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\GioHang.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\GioHang.cs",
+              "RelativeToolTip": "laptoponline\\Models\\GioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:06:41.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChiTietDonHang.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\ChiTietDonHang.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\ChiTietDonHang.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\ChiTietDonHang.cs",
+              "RelativeToolTip": "laptoponline\\Models\\ChiTietDonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:13:05.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DonHang.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\DonHang.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\DonHang.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\DonHang.cs",
+              "RelativeToolTip": "laptoponline\\Models\\DonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:12:40.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ChiTietGioHang.cs",
+              "DocumentMoniker": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\ChiTietGioHang.cs",
+              "RelativeDocumentMoniker": "laptoponline\\Models\\ChiTietGioHang.cs",
+              "ToolTip": "D:\\study\\dai hoc\\nam3\\API\\BTL\\laptoponline\\laptoponline\\laptoponline\\Models\\ChiTietGioHang.cs",
+              "RelativeToolTip": "laptoponline\\Models\\ChiTietGioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:09:33.512Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

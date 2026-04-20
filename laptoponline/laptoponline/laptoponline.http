@@ -1,0 +1,6 @@
+@laptoponline_HostAddress = http://localhost:5116
+
+GET {{laptoponline_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

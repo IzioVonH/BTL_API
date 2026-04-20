@@ -1,0 +1,18 @@
+wwwroot\checkout.html
+wwwroot\chitiet.html
+wwwroot\giohang.html
+wwwroot\index.html
+wwwroot\js\main.js
+wwwroot\css\style.css
+wwwroot\images\pc1.jpg
+wwwroot\sanpham.html
+wwwroot\images\pc2.jpg
+wwwroot\images\lapmsi1.jpg
+wwwroot\images\lapdell2.jpg
+D:\study\dai hoc\nam3\API\BTL\laptoponline\laptoponline\laptoponline\wwwroot\checkout.html
+D:\study\dai hoc\nam3\API\BTL\laptoponline\laptoponline\laptoponline\wwwroot\chitiet.html
+D:\study\dai hoc\nam3\API\BTL\laptoponline\laptoponline\laptoponline\wwwroot\giohang.html
+D:\study\dai hoc\nam3\API\BTL\laptoponline\laptoponline\laptoponline\wwwroot\index.html
+D:\study\dai hoc\nam3\API\BTL\laptoponline\laptoponline\laptoponline\wwwroot\css\style.css
+D:\study\dai hoc\nam3\API\BTL\laptoponline\laptoponline\laptoponline\wwwroot\js\main.js
+D:\study\dai hoc\nam3\API\BTL\laptoponline\laptoponline\laptoponline\wwwroot\sanpham.html
